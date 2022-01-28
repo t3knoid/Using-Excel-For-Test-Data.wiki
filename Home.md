@@ -1,4 +1,4 @@
-# Using-Excel-For-Test-Data
+# Using Excel For Test Data
 
 Article on using Excel for test data storage. This article was originally published by Dr. James McCaffrey on MSDN at http://msdn.microsoft.com/msdnmag/issues/06/11/testrun/default.aspx.
 
